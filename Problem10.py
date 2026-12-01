@@ -1,2 +1,6 @@
-with open("input10.txt", "r") as inputFile:
-    parsedInput = inputFile.readlines()
+with open("inputFiles/input10.txt", "r") as inputFile:
+    inputFileLines = inputFile.readlines()
+    parsedInput = [int(line.strip()) for line in inputFileLines]
+
+    def solution(parsedInput):
+        return 
