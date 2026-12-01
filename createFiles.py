@@ -18,7 +18,8 @@ for number in range(1,numberInput):
     parsedInput = [int(line.strip()) for line in inputFileLines]
 
 def solution(parsedInput):
-        return """.format(destinationPath, inputFile)
+    return 
+solution(parsedInput)""".format(destinationPath, inputFile)
 
     writeProgramFile.write(boilerPlateCode)
     writeProgramFile.close()

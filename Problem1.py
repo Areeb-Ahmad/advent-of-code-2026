@@ -3,4 +3,5 @@ with open("inputFiles/input1.txt", "r") as inputFile:
     parsedInput = [int(line.strip()) for line in inputFileLines]
 
 def solution(parsedInput):
-        return 
+    return 
+solution(parsedInput)
